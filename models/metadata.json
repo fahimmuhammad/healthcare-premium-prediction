@@ -1,0 +1,94 @@
+{
+  "final_model": "segmented: young=gbm_median, rest=random_forest",
+  "best_single_model": "random_forest",
+  "params": {
+    "linear": {},
+    "ridge": {
+      "alpha": 2.793450447381545
+    },
+    "random_forest": {
+      "n_estimators": 800,
+      "max_depth": 15,
+      "min_samples_leaf": 2,
+      "max_features": 0.9667573028707032
+    },
+    "xgboost": {
+      "n_estimators": 350,
+      "learning_rate": 0.01311460731145182,
+      "max_depth": 7,
+      "min_child_weight": 1.5019605038798194,
+      "subsample": 0.7011288714519536,
+      "colsample_bytree": 0.8654989086240605,
+      "reg_lambda": 6.949905618761417
+    },
+    "lightgbm": {
+      "n_estimators": 250,
+      "learning_rate": 0.015340322234469966,
+      "num_leaves": 25,
+      "min_child_samples": 8,
+      "subsample": 0.8694446101475583,
+      "colsample_bytree": 0.9616542954765512,
+      "reg_lambda": 1.7454435436565774,
+      "subsample_freq": 1
+    }
+  },
+  "features": [
+    "Age",
+    "Diabetes",
+    "BloodPressureProblems",
+    "AnyTransplants",
+    "AnyChronicDiseases",
+    "Height",
+    "Weight",
+    "KnownAllergies",
+    "HistoryOfCancerInFamily",
+    "NumberOfMajorSurgeries",
+    "BMI",
+    "ConditionsCount",
+    "HealthRiskScore"
+  ],
+  "young_max_age": 25,
+  "n_train": 788,
+  "n_test": 198,
+  "duplicates_removed": 0,
+  "test": {
+    "r2": 0.8719,
+    "rmse": 2300.4,
+    "mae": 980.5,
+    "mape_pct": 3.56,
+    "within_10pct": 0.904,
+    "n": 198
+  },
+  "test_young": {
+    "r2": -0.0745,
+    "rmse": 2136.0,
+    "mae": 562.5,
+    "mape_pct": 2.5,
+    "within_10pct": 0.9062,
+    "n": 32
+  },
+  "test_rest": {
+    "r2": 0.8194,
+    "rmse": 2330.8,
+    "mae": 1061.1,
+    "mape_pct": 3.77,
+    "within_10pct": 0.9036,
+    "n": 166
+  },
+  "test_single_model": {
+    "r2": 0.8661,
+    "rmse": 2351.7,
+    "mae": 1164.7,
+    "mape_pct": 4.78,
+    "within_10pct": 0.8535,
+    "n": 198
+  },
+  "interval_q90": {
+    "rest": 0.09712758799171886,
+    "young": 0.21052631578947367
+  },
+  "interval_test_coverage": 0.8889,
+  "young_base_premium_share": 0.8984,
+  "base_premium": 15000.0,
+  "training_minutes": 11.8
+}
